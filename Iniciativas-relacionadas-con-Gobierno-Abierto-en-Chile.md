@@ -49,14 +49,18 @@ _Colaboradores_
 * Alto impacto: http://innovacionsocial.uc.cl/altoimpacto/
 
 
+
+***
+
 **Nombre de la iniciativa:** Laboratorio de Gobierno
 
 **Institución:**Gobierno de Chile.
 
 **URL de la iniciativa:** https://lab.gob.cl/#intro
 
+El laboratorio de Chile tiene como finalidad desarrollar, facilitar y promover procesos de innovación centrado en los usuarios dentro de las instituciones del Estado.
 
 
 
 
-
+***
