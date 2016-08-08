@@ -58,9 +58,11 @@ _Colaboradores_
 
 **URL de la iniciativa:** https://lab.gob.cl/#intro
 
+
+**Objetivo:**
+
+
 El laboratorio de Chile tiene como finalidad desarrollar, facilitar y promover procesos de innovación centrado en los usuarios dentro de las instituciones del Estado.
-
-
-
+Es un espacio privilegiado para llevar adelante una estrategia que permita imaginar, diseñar y co-crear junto a diversos actores, los servicios públicos que el gobierno debe entregar a una nueva ciudadanía. 
 
 ***
