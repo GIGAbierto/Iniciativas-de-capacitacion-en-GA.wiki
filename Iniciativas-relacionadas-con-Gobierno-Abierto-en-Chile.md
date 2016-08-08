@@ -21,7 +21,7 @@ _Permanente_
 _Colaboradores_
 
 * 7 estudiantes de ingeniería.
-*  1 estudiante de trabajo social.
+* 1 estudiante de trabajo social.
 
 
 
