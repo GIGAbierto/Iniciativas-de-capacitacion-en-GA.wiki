@@ -66,3 +66,7 @@ El laboratorio de Chile tiene como finalidad desarrollar, facilitar y promover p
 Es un espacio privilegiado para llevar adelante una estrategia que permita imaginar, diseñar y co-crear junto a diversos actores, los servicios públicos que el gobierno debe entregar a una nueva ciudadanía. 
 
 ***
+
+
+**Euipo**
+
