@@ -49,6 +49,11 @@ _Colaboradores_
 * Alto impacto: http://innovacionsocial.uc.cl/altoimpacto/
 
 
+**Nombre de la iniciativa:** Laboratorio de Gobierno
+
+**Institución:**Gobierno de Chile.
+
+**URL de la iniciativa:** https://lab.gob.cl/#intro
 
 
 
