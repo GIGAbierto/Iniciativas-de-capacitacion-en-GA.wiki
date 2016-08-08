@@ -8,6 +8,21 @@ Colab es un laboratorio de innovación que nació en 2011. El proyecto funciona 
 
 **Objetivo**: co-construcción de un ecosistema de innovación y emprendimiento social que fomente el progreso sustentable de Chile  a través de la formación de agentes de cambio en personas, organizaciones y nuevos modelos de creación de valor.
 
+**Equipo**
+
+_Permanente_
+
+* 4 ingenieros comerciales.
+* 1 diseñador gráfico.
+* 1 bioquímico.
+* 1 cientista político.
+* 1 contador.
+
+_Colaboradores_
+
+* 7 estudiantes de ingeniería.
+*  1 estudiante de trabajo social.
+
 
 
 
