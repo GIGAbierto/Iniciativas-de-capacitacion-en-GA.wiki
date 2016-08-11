@@ -70,3 +70,5 @@ Es un espacio privilegiado para llevar adelante una estrategia que permita imagi
 
 **Euipo**
 
+
+El equipo está compuesto en su mayoría por funcionarios de los ministerios de Gobierno , aunque cuentan con representantes de la sociedad civil y de universidades.
