@@ -27,7 +27,11 @@ La iniciativa busca crear _"un espacio abierto e inclusivo donde se puedan promo
 Celeste Gigli Box, politóloga.
 
 
+**Nombre de la iniciativa:** Doctorado en Dirección de la Innovación Sistémica
 
+**Institución:** Instituto Tecnológico Buenos Aires (ITBA)
+
+**URL de la iniciativa:** http://itba.edu.ar/doctoradoinnovacion/propuesta-academica.html
 
 
 
