@@ -47,4 +47,8 @@ El programa utiliza metodologías  como la innovación disruptiva, la inteligenc
 **URL de la  iniciativa:** http://redacademicagobabierto.org/
 
 
-Según su propia páina web, buscan _favorecer la generación de espacios de cooperación a nivel local, regional y global en el sector académico, a fin de difundir, investigar, enseñar y publicar sobre el enfoque de GA; así como co-crear, con otros actores de la sociedad civil y gobiernos, propuestas de apertura institucional y ciudadana, de transparencia, de acceso a la información, rendición de cuentas, participación y colaboración._
+Según su propia página web, buscan _favorecer la generación de espacios de cooperación a nivel local, regional y global en el sector académico, a fin de difundir, investigar, enseñar y publicar sobre el enfoque de GA; así como co-crear, con otros actores de la sociedad civil y gobiernos, propuestas de apertura institucional y ciudadana, de transparencia, de acceso a la información, rendición de cuentas, participación y colaboración._
+
+**Equipo**
+
+La red está formada por miembros y auspiciantes. Los miembros de la Red son instituciones académicas, académicos y profesionales. Los auspiciantes pueden ser académicos, OSCs, organizaciones internacionales, redes, donantes, empresarios y toda otra persona o institución interesada en la temática de gobierno abierto.
