@@ -24,6 +24,10 @@ La iniciativa busca crear _"un espacio abierto e inclusivo donde se puedan promo
 
 **Equipo**
 
+Celeste Gigli Box, politóloga.
+
+
+
 
 
 
