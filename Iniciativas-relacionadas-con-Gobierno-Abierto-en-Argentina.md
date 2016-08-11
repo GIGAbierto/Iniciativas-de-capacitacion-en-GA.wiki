@@ -27,6 +27,7 @@ La iniciativa busca crear _"un espacio abierto e inclusivo donde se puedan promo
 Celeste Gigli Box, politóloga.
 
 
+
 **Nombre de la iniciativa:** Doctorado en Dirección de la Innovación Sistémica
 
 **Institución:** Instituto Tecnológico Buenos Aires (ITBA)
@@ -36,3 +37,14 @@ Celeste Gigli Box, politóloga.
 
 El programa utiliza metodologías  como la innovación disruptiva, la inteligencia colectiva, las ciencias sistémicas, la biomimética, el design thinking y la experimentación de negocios, con el objetivo de formar líderes para dirigir la innovación desde una visión sistémica, capaces de desarrollar soluciones surgidas desde la inteligencia colectiva, a partir de nuevas formas de investigación que incorporen tanto la creatividad tecnológica como el triple impacto: social, ambiental y económico.
 
+
+**Nombre de la iniciativa:** Red Académica de Gobierno Abierto.
+
+
+**Institución:** No poseen un espacio formal.
+
+
+URL de la  iniciativa: http://redacademicagobabierto.org/
+
+
+Según su propia páina web, buscan _favorecer la generación de espacios de cooperación a nivel local, regional y global en el sector académico, a fin de difundir, investigar, enseñar y publicar sobre el enfoque de GA; así como co-crear, con otros actores de la sociedad civil y gobiernos, propuestas de apertura institucional y ciudadana, de transparencia, de acceso a la información, rendición de cuentas, participación y colaboración._
