@@ -34,4 +34,5 @@ Celeste Gigli Box, politóloga.
 **URL de la iniciativa:** http://itba.edu.ar/doctoradoinnovacion/propuesta-academica.html
 
 
+El programa utiliza metodologías  como la innovación disruptiva, la inteligencia colectiva, las ciencias sistémicas, la biomimética, el design thinking y la experimentación de negocios, con el objetivo de formar líderes para dirigir la innovación desde una visión sistémica, capaces de desarrollar soluciones surgidas desde la inteligencia colectiva, a partir de nuevas formas de investigación que incorporen tanto la creatividad tecnológica como el triple impacto: social, ambiental y económico.
 
