@@ -44,7 +44,7 @@ El programa utiliza metodologías  como la innovación disruptiva, la inteligenc
 **Institución:** No poseen un espacio formal.
 
 
-URL de la  iniciativa: http://redacademicagobabierto.org/
+**URL de la  iniciativa:** http://redacademicagobabierto.org/
 
 
 Según su propia páina web, buscan _favorecer la generación de espacios de cooperación a nivel local, regional y global en el sector académico, a fin de difundir, investigar, enseñar y publicar sobre el enfoque de GA; así como co-crear, con otros actores de la sociedad civil y gobiernos, propuestas de apertura institucional y ciudadana, de transparencia, de acceso a la información, rendición de cuentas, participación y colaboración._
