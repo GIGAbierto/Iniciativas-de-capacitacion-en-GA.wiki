@@ -74,4 +74,6 @@ La red está formada por miembros y auspiciantes. Los miembros de la Red son ins
 * Primera Jornada Académica de Gobierno Abierto - Buenos Aires
 * Anuncio de la Red en Perú
 * Lanzamiento de la Red en OGP Global Summit, México
-* Primeras Jornadas Cuyanas de Gobierno Abierto que se desarrollarán en la UNCuyo los días 23 y 24 de Mayo de 2016. Para la Red éste constituye su segundo evento, el que será presentado por el Nodo Cuyo.
+* Primeras Jornadas Cuyanas de Gobierno Abierto en la UNCuyo los días 23 y 24 de Mayo de 2016. Para la Red éste constituye su segundo evento, el que será presentado por el Nodo Cuyo.
+
+
