@@ -2,17 +2,17 @@
 
 Reunirse en equipos de 2 personas y elegir 1 solicitud de acceso a la información pública de las siguientes:
 
-Gobierno Nacional
+**Gobierno Nacional**
 
 Presupuesto asignado y ejecutado en los años 2013 en el programa Víctimas c/ las violencias, Oficinas de rescate y acompañamiento a las personas damnificadas.
 Por departamento y durante los últimos 5 años, año por año, cuántos empleados de planta transitoria ganan menos de $10.000 pesos en mano.
 
 Realizar las siguientes actividades:
 
-Hacer research de los temas de las solicitudes: listar en bullets lo que encontraron (10 minutos)
-¿En qué organismo/s creen que está la información? ¿Dónde entregarían la solicitud de acceso a la información?(5 minutos). Para esta pregunta puede ayudarles el mapa del Estado: http://mapadelestado.modernizacion.gob.ar/sitio/
-¿Cuáles creen que son las debilidades de los pedidos tal como están escritos? (5 minutos)
-¿Reformularían la pregunta? ¿Cómo? Redactarla.(10)
+* Hacer research de los temas de las solicitudes: listar en bullets lo que encontraron (10 minutos)
+* ¿En qué organismo/s creen que está la información? ¿Dónde entregarían la solicitud de acceso a la información?(5 minutos). Para esta pregunta puede ayudarles el mapa del Estado: http://mapadelestado.modernizacion.gob.ar/sitio/
+* ¿Cuáles creen que son las debilidades de los pedidos tal como están escritos? (5 minutos)
+* ¿Reformularían la pregunta? ¿Cómo? Redactarla.(10)
 
 Puesta en común de todos los equipos: 10 minutos.
 
@@ -26,7 +26,7 @@ http://data.buenosaires.gob.ar/dataset/acceso-a-la-informacion-publica/resource/
 
 (En la columna TEMA figura el detalle de la solicitud de acceso a la información)
 
-¿Cómo hacer una solicitud de acceso a la información pública?
+**¿Cómo hacer una solicitud de acceso a la información pública?**
 
 En la Argentina, a nivel federal contamos con el decreto 1172/03 que permite hacer pedidos en todas las dependencias que se encuentren bajo la jurisdicción del Poder Ejecutivo Nacional.
 
