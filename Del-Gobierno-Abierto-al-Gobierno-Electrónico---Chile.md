@@ -119,4 +119,4 @@ Asistencia
 Participación efectiva
 Colaboración.
 
-[PPT de la clase](https://drive.google.com/file/d/0B1C_nn6RC4S7YVVRbnNoTjZES0k/view?usp=sharing)
+[PPT de la clase](https://drive.google.com/file/d/0B1C_nn6RC4S7RnZpZEF1TjNvRkx5b1hTTl9pSHJEekNPYTQ4/view?usp=sharing)
