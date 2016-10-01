@@ -6,7 +6,7 @@ Para la siguiente actividad seleccionamos solicitudes de acceso a la informació
 
 ### Reunirse en pares  y elegir 1 solicitud de acceso a la información pública de las siguientes:
 
-* Presupuesto asignado y ejecutado en los años 2013 en el programa Víctimas c/ las violencias, Oficinas de rescate y acompañamiento a las personas damnificadas. Tal vez agregar un poco mas de info y links
+* Presupuesto asignado y ejecutado en los años 2013 en el programa Víctimas c/ las violencias, Oficinas de rescate y acompañamiento a las personas damnificadas. 
 * Por departamento y durante los últimos 5 años, año por año, cuántos empleados de planta transitoria ganan menos de $10.000 pesos en mano.
 
 ### Realizar las siguientes actividades:
